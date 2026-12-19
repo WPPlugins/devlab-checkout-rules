@@ -1,0 +1,256 @@
+# Copyright (C) 2026 CodersGround
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-06T12:46:18+00:00\n"
+"Project-Id-Version: DevLab Checkout Rules 0.3.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/devlab-checkout-rules\n"
+"X-Domain: devlab-checkout-rules\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: devlab-checkout-rules.php:3
+msgid "DevLab Checkout Rules"
+msgstr ""
+
+#. Description of the plugin
+#: devlab-checkout-rules.php:4
+msgid "Add conditional fields to the WooCommerce Checkout block and save the answers with each order."
+msgstr ""
+
+#. Author of the plugin
+#: devlab-checkout-rules.php:11
+msgid "CodersGround"
+msgstr ""
+
+#. Author URI of the plugin
+#: devlab-checkout-rules.php:12
+msgid "https://codersground.com/"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:48
+msgid "DevLab Checkout Rules requires WooCommerce 9.9 or newer."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:59
+msgid "Choose a checkout page containing the WooCommerce Checkout block to display these rules."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:64
+msgid "The rule settings were not updated. Check the field label and the settings for the selected field type and condition."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:95
+msgid "Condition"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:96
+msgid "Status"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:111
+msgid "Incomplete"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:115
+msgid "Review unavailable products"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:121
+msgid "Review unavailable categories"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:127
+msgid "Field label, e.g. Purchase order number"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:132
+#: includes/class-dlcr-admin.php:133
+msgid "Checkout rule updated."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:134
+msgid "Checkout rule published."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:135
+msgid "Checkout rule saved."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:136
+msgid "Checkout rule submitted."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:137
+msgid "Checkout rule scheduled."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:138
+msgid "Checkout rule draft updated."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:152
+msgid "Checkout field settings"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:177
+msgid "Field type"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:181
+msgid "Date (requires WooCommerce 11.2 or newer)"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:190
+msgid "Dropdown choices"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:193
+msgid "Enter one choice per line, in the order shoppers should see them."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:197
+msgid "Show field when"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:204
+msgid "Enable the Company field in the Checkout block settings."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:208
+msgid "Products"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:211
+msgid "Search for products or variations"
+msgstr ""
+
+#. translators: %d: Product ID.
+#: includes/class-dlcr-admin.php:215
+#, php-format
+msgid "Unavailable product #%d"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:221
+msgid "Any selected product can match. Selecting a variable product includes its variations."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:223
+msgid "Remove or replace unavailable products before saving this rule."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:228
+msgid "Product categories"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:231
+msgid "Search categories"
+msgstr ""
+
+#. translators: %d: Product category ID.
+#: includes/class-dlcr-admin.php:235
+#, php-format
+msgid "Unavailable category #%d"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:241
+msgid "Any selected category can match. Parent categories include their subcategories."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:243
+msgid "Remove or replace unavailable categories before saving this rule."
+msgstr ""
+
+#: includes/class-dlcr-admin.php:248
+msgid "Minimum item count"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:252
+msgid "Coupon code"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:256
+msgid "Required"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:257
+msgid "Require a value or a checked box when this field appears"
+msgstr ""
+
+#: includes/class-dlcr-admin.php:260
+msgid "Publish the rule to enable it. Set it to Draft to hide the field on checkout and keep its label on existing orders."
+msgstr ""
+
+#: includes/class-dlcr-rules.php:48
+msgid "Checkout Rules"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:49
+msgid "Checkout Rule"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:50
+msgid "Add Checkout Rule"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:51
+msgid "Edit Checkout Rule"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:52
+msgid "No checkout rules yet."
+msgstr ""
+
+#: includes/class-dlcr-rules.php:70
+msgid "Short text"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:71
+msgid "Checkbox"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:72
+msgid "Dropdown"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:75
+msgid "Date"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:86
+msgid "Always show"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:87
+msgid "Billing company has a value"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:88
+msgid "Cart contains any selected product"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:89
+msgid "Cart contains a product from any selected category"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:90
+msgid "Cart contains no products from the selected categories"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:91
+msgid "Cart contains at least this many items"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:92
+msgid "Cart uses a coupon code"
+msgstr ""
+
+#: includes/class-dlcr-rules.php:93
+msgid "Cart needs shipping"
+msgstr ""
